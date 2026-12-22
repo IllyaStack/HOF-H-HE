@@ -12,7 +12,7 @@ more transparent, intuitive and accessible.
 
 ## Live Demo
 
-[Explore HOF & HÖHE](https://illyastack.github.io/HOF-HOEHE/)
+[Explore HOF & HÖHE](https://illyastack.github.io/HOF-H-HE/)
 
 ## Features
 
