@@ -42,7 +42,7 @@ function ScrollAndMeta() {
 export function App() {
   return (
     <AppProvider>
-      <BrowserRouter>
+      <HashRouter>
         <ScrollAndMeta />
         <Layout>
           <Routes>
@@ -58,7 +58,7 @@ export function App() {
             <Route path="*" element={<HomePage />} />
           </Routes>
         </Layout>
-      </BrowserRouter>
+      </HashRouter>
     </AppProvider>
   );
 }
